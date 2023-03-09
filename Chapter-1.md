@@ -35,3 +35,5 @@ https://imgur.com/a/Qzk5QxP
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/Qzk5QxP"  ><a href="//imgur.com/a/Qzk5QxP">CH1 Coursera</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 https://imgur.com/a/Qzk5QxP
+
+![image](https://user-images.githubusercontent.com/7607213/223975751-49e76d76-db2f-434c-8984-7c40ba2ab9d2.png)
