@@ -27,3 +27,11 @@ Remember that this is an in-browser Python emulator and as your programs get mor
 There are three files loaded into this environment from the Python for Everybody web site and ready for you to open if you want to do file processing: "mbox-short.txt", "romeo.txt", and "words.txt".
 
 ![ps://www.py4e.com/tools/pythonauto/?PHPSESSID=35dc45521e0cdd7f2254973c789b9839](https://imgur.com/a/Y1kvEeP)
+
+![image](https://user-images.githubusercontent.com/7607213/223975414-18fd4f0c-5861-4e18-bc2d-45263506bb93.png)
+https://imgur.com/a/Qzk5QxP
+![](https://imgur.com/a/Qzk5QxP)
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/Qzk5QxP"  ><a href="//imgur.com/a/Qzk5QxP">CH1 Coursera</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+https://imgur.com/a/Qzk5QxP
